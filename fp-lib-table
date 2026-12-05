@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "gorakTechLibrary") (type "KiCad") (uri "/home/gg/Documents/dev/personal/kicad_components_gorak_tech/gorakTechLibrary.pretty") (options "") (descr ""))
+)
