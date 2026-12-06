@@ -976,16 +976,16 @@
 		(uuid "27f0b39e-16ea-418b-914d-8ec77add46e7")
 	)
 	(no_connect
+		(at 128.27 80.01)
+		(uuid "433dc305-d86e-4de1-a4f9-d5ace5ef9fd5")
+	)
+	(no_connect
 		(at 176.53 72.39)
 		(uuid "5bb29a98-acce-4d6a-805c-67efce92478e")
 	)
 	(no_connect
 		(at 128.27 95.25)
 		(uuid "6d49f726-eb2d-4b17-95a9-daa10a4be478")
-	)
-	(no_connect
-		(at 176.53 87.63)
-		(uuid "74da0fa6-262a-4b29-b963-f4dcbb427ba2")
 	)
 	(no_connect
 		(at 128.27 105.41)
@@ -1015,16 +1015,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 80.01) (xy 128.27 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35d4734f-239b-4657-9a03-28411573d487")
-	)
-	(wire
-		(pts
 			(xy 176.53 121.92) (xy 187.96 121.92)
 		)
 		(stroke
@@ -1042,6 +1032,16 @@
 			(type default)
 		)
 		(uuid "3f8ab994-c7f3-4101-9441-aaab5678281e")
+	)
+	(wire
+		(pts
+			(xy 186.69 87.63) (xy 176.53 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "494ac248-315f-4d1e-b3b7-598df9b7ae9e")
 	)
 	(wire
 		(pts
@@ -1241,24 +1241,24 @@
 	)
 	(global_label "ESP32-NRST-MCU"
 		(shape input)
-		(at 118.11 80.01 180)
+		(at 186.69 87.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "531f936d-0a75-4189-a4b2-e8935880a45f")
+		(uuid "515e6e08-4523-4a90-9818-8ac4d7e13009")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.103 80.01 0)
+			(at 207.697 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)

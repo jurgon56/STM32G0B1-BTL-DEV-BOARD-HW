@@ -2091,7 +2091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "080a5846-d712-4668-ac9d-55a9d37d33f8")
-		(property "Reference" "C7"
+		(property "Reference" "C6"
 			(at 50.8 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2166,7 +2166,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/8d264d8c-b9fa-4cc8-8f99-288960680291"
-					(reference "C7")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -2724,7 +2724,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23924c03-4813-4321-a5ca-0e8d35ab76ec")
-		(property "Reference" "C8"
+		(property "Reference" "C7"
 			(at 78.74 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2799,7 +2799,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/8d264d8c-b9fa-4cc8-8f99-288960680291"
-					(reference "C8")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -2988,7 +2988,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "661dcd29-e741-4ef6-8a7d-83928a75bdd8")
-		(property "Reference" "R18"
+		(property "Reference" "R6"
 			(at 247.65 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3063,7 +3063,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/8d264d8c-b9fa-4cc8-8f99-288960680291"
-					(reference "R18")
+					(reference "R6")
 					(unit 1)
 				)
 			)

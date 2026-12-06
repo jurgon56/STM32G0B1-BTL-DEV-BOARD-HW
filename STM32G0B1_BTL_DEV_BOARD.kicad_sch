@@ -128,28 +128,26 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "gorakTechLibrary:Symbol_Board_Mods"
+		(symbol "gorakTechLibrary:Sym_Board_Mods"
 			(exclude_from_sim no)
-			(in_bom no)
-			(on_board no)
+			(in_bom yes)
+			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#SYM"
-				(at 0 6.985 0)
+			(property "Reference" "SYM"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "Board Modifications"
-				(at 0 -7.112 0)
+			(property "Value" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -178,18 +176,7 @@
 					)
 				)
 			)
-			(property "Description" "Slikscreen Modifications Record"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Enable" "0"
+			(property "Description" "Board Modifications"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -211,7 +198,7 @@
 					)
 				)
 			)
-			(symbol "Symbol_Board_Mods_1_1"
+			(symbol "Sym_Board_Mods_1_1"
 				(circle
 					(center 0 0)
 					(radius 4.5791)
@@ -237,28 +224,26 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "gorakTechLibrary:Symbol_Company"
-			(exclude_from_sim no)
+		(symbol "gorakTechLibrary:Sym_Company"
+			(exclude_from_sim yes)
 			(in_bom no)
-			(on_board no)
+			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#SYM"
-				(at 0 6.985 0)
+			(property "Reference" "SYM"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "Symbol_Company"
-				(at 0 -7.112 0)
+			(property "Value" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -287,18 +272,7 @@
 					)
 				)
 			)
-			(property "Description" "Slikscreen Company Logo"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Enable" "0"
+			(property "Description" "Company Logo"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -320,7 +294,7 @@
 					)
 				)
 			)
-			(symbol "Symbol_Company_1_1"
+			(symbol "Sym_Company_1_1"
 				(circle
 					(center 0 0)
 					(radius 4.5791)
@@ -332,7 +306,7 @@
 						(type none)
 					)
 				)
-				(text "C"
+				(text "C\n"
 					(at 0 -0.254 0)
 					(effects
 						(font
@@ -663,6 +637,92 @@
 		)
 	)
 	(symbol
+		(lib_id "gorakTechLibrary:Sym_Company")
+		(at 27.94 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36eeb299-b2aa-4388-86b5-f43b44507a8f")
+		(property "Reference" "SYM1"
+			(at 34.29 95.3098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 27.94 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "gorakTechLibrary:GORAK_Logo_Symbol_6mm"
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Company Logo"
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STM32G0B1_BTL_DEV_BOARD"
+				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc"
+					(reference "SYM1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 73.66 100.33 90)
 		(unit 1)
@@ -799,156 +859,6 @@
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc"
 					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "gorakTechLibrary:Symbol_Company")
-		(at 34.29 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "585ed0e6-e5a9-49b7-8cae-657c835f0889")
-		(property "Reference" "#SYM2"
-			(at 34.29 93.345 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Symbol_Company"
-			(at 34.29 107.442 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "gorakTechLibrary:Logo_Company_gorakTech"
-			(at 34.29 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Slikscreen Company Logo"
-			(at 34.29 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "STM32G0B1_BTL_DEV_BOARD"
-				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc"
-					(reference "#SYM2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "gorakTechLibrary:Symbol_Board_Mods")
-		(at 54.61 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f4ca32b-9c6f-41b6-b3fe-e2727058f625")
-		(property "Reference" "#SYM1"
-			(at 54.61 93.345 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Board Modifications"
-			(at 54.61 107.442 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "gorakTechLibrary:Symbol_6_Mods"
-			(at 54.61 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Slikscreen Modifications Record"
-			(at 54.61 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "STM32G0B1_BTL_DEV_BOARD"
-				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc"
-					(reference "#SYM1")
 					(unit 1)
 				)
 			)
@@ -1169,6 +1079,92 @@
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "gorakTechLibrary:Sym_Board_Mods")
+		(at 27.94 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d9eedc3e-6487-414d-9fe2-f5ee795f5654")
+		(property "Reference" "SYM2"
+			(at 34.29 108.0098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 27.94 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "gorakTechLibrary:Symbol_6_Mods"
+			(at 27.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Board Modifications"
+			(at 27.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 27.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STM32G0B1_BTL_DEV_BOARD"
+				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc"
+					(reference "SYM2")
 					(unit 1)
 				)
 			)

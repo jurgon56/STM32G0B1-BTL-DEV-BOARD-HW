@@ -464,7 +464,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
+		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -489,7 +489,7 @@
 					)
 				)
 			)
-			(property "Value" "+3.3V"
+			(property "Value" "+5V"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -521,7 +521,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -543,7 +543,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_0_1"
+			(symbol "+5V_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -581,7 +581,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_1_1"
+			(symbol "+5V_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -881,7 +881,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 85.09) (xy 82.55 83.82)
+			(xy 82.55 86.36) (xy 82.55 83.82)
 		)
 		(stroke
 			(width 0)
@@ -941,7 +941,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 92.71) (xy 82.55 93.98)
+			(xy 82.55 93.98) (xy 82.55 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1103,7 +1103,8 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 82.55 66.04 90)
+		(at 82.55 66.04 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1111,10 +1112,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "009c5ca7-f9a1-4b67-bc92-201fd1317dee")
 		(property "Reference" "SW1"
-			(at 83.82 64.7699 90)
+			(at 81.28 64.7699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1124,8 +1124,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 83.82 67.3099 90)
+		(property "Value" "SW_Boot0"
+			(at 81.28 67.3099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1135,8 +1135,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 77.47 66.04 0)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 87.63 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1147,7 +1147,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 66.04 0)
+			(at 87.63 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1158,6 +1158,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 82.55 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
 			(at 82.55 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1195,7 +1206,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d1a8c08-af38-43b8-898c-d1921d35468d")
-		(property "Reference" "C6"
+		(property "Reference" "C14"
 			(at 194.31 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1217,7 +1228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 191.4652 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1270,7 +1281,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "C6")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -1287,7 +1298,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a6714e8-82ec-4ac9-951c-5d4b631cf41f")
-		(property "Reference" "R23"
+		(property "Reference" "R14"
 			(at 89.154 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1360,92 +1371,14 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "R23")
+					(reference "R14")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 82.55 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2f806d50-bd3e-4b61-ae4d-64b67fc25345")
-		(property "Reference" "#PWR01"
-			(at 82.55 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 82.55 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 82.55 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d8f3488d-009d-46ea-bfd2-05d9589c57f6")
-		)
-		(instances
-			(project "STM32G0B1_BTL_DEV_BOARD"
-				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
+		(lib_id "power:+5V")
 		(at 190.5 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -1455,8 +1388,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "40fa586a-1a15-4e42-845d-7b4d894138ae")
-		(property "Reference" "#PWR010"
+		(uuid "4dc5099c-527c-4f21-9e95-73c4c7b4ce7b")
+		(property "Reference" "#PWR052"
 			(at 190.5 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1467,7 +1400,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3V3"
 			(at 190.5 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1499,7 +1432,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 190.5 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1511,12 +1444,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "44b90967-5161-4d92-8498-6bd7903e7d4d")
+			(uuid "e48c80d6-d940-4966-be71-fa741d9fd51c")
 		)
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "#PWR010")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -1533,7 +1466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a86b2d6-3208-4fe9-97c1-20b9061fc951")
-		(property "Reference" "R27"
+		(property "Reference" "R16"
 			(at 191.008 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1661,7 +1594,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "R27")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -1669,7 +1602,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 82.55 93.98 0)
+		(at 82.55 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1680,7 +1613,7 @@
 		(fields_autoplaced yes)
 		(uuid "9b8a79a3-5531-4e07-a284-734a6938babb")
 		(property "Reference" "#PWR02"
-			(at 82.55 100.33 0)
+			(at 82.55 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1691,7 +1624,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 82.55 99.06 0)
+			(at 82.55 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1701,7 +1634,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 93.98 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1712,7 +1645,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 93.98 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1723,7 +1656,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 82.55 93.98 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1756,7 +1689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9daa1d78-a0e8-4dee-85da-d5f2fec003bd")
-		(property "Reference" "R25"
+		(property "Reference" "R12"
 			(at 83.058 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1767,7 +1700,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10kR"
+		(property "Value" "1kR"
 			(at 83.058 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1811,7 +1744,18 @@
 				)
 			)
 		)
-		(property "Part Number" "311-5.1KARTR-ND"
+		(property "Part Number" ""
+			(at 82.55 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
 			(at 82.55 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1831,7 +1775,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "R25")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -1839,7 +1783,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 83.82 90)
+		(at 109.22 83.82 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1848,8 +1793,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a509d187-34e9-4303-b924-8f8f94e0a603")
-		(property "Reference" "R24"
-			(at 104.394 82.804 90)
+		(property "Reference" "R15"
+			(at 114.046 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1859,7 +1804,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 114.046 82.804 90)
+			(at 104.394 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1921,7 +1866,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "R24")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -1929,7 +1874,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 88.9 180)
+		(at 82.55 90.17 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1938,8 +1883,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3aace3b-b7d5-4801-8aab-11a7b9424ef3")
-		(property "Reference" "R26"
-			(at 83.058 85.09 0)
+		(property "Reference" "R13"
+			(at 83.058 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1950,7 +1895,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 83.058 92.71 0)
+			(at 83.058 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1961,7 +1906,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 84.328 88.9 90)
+			(at 84.328 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1972,7 +1917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 88.9 0)
+			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1983,7 +1928,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 88.9 0)
+			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1994,7 +1939,7 @@
 			)
 		)
 		(property "Part Number" "311-5.1KARTR-ND"
-			(at 82.55 88.9 0)
+			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2013,15 +1958,15 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
-					(reference "R26")
+					(reference "R13")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 204.47 86.36 90)
+		(lib_id "power:+5V")
+		(at 82.55 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2030,31 +1975,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c80f3f45-a757-434c-9f6c-d3fda7e54115")
-		(property "Reference" "SW2"
-			(at 205.74 85.0899 90)
+		(uuid "c5498a82-4968-4153-82bd-fd5a1d4a9943")
+		(property "Reference" "#PWR049"
+			(at 82.55 60.96 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 205.74 87.6299 90)
+		(property "Value" "+3V3"
+			(at 82.55 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 199.39 86.36 0)
+			(at 82.55 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2065,7 +2009,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 86.36 0)
+			(at 82.55 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 82.55 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12986da6-a895-47f7-adce-237abccabc10")
+		)
+		(instances
+			(project "STM32G0B1_BTL_DEV_BOARD"
+				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/cd98a9b5-93ba-4db1-adc4-f7d004bec32a"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 204.47 86.36 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c80f3f45-a757-434c-9f6c-d3fda7e54115")
+		(property "Reference" "SW2"
+			(at 203.2 85.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Reset"
+			(at 203.2 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 209.55 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2076,6 +2099,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 204.47 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
 			(at 204.47 86.36 0)
 			(hide yes)
 			(show_name no)

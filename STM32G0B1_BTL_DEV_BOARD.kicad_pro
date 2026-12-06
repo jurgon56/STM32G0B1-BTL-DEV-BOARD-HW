@@ -69,8 +69,127 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "silk_over_copper|158144250|45620000|fa09c85a-9e86-400d-a12a-f88e0eb62593|9dce045f-f14b-46a3-8372-60bfe2e86ba0",
+          ""
+        ],
+        [
+          "silk_over_copper|158144250|63400000|b2996df6-a8bb-4532-986f-69a6c04264a7|fa8edac5-43bf-4c42-b2f5-759928b1f89d",
+          ""
+        ],
+        [
+          "silk_over_copper|158537250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|9dce045f-f14b-46a3-8372-60bfe2e86ba0",
+          ""
+        ],
+        [
+          "silk_over_copper|158537250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|fa8edac5-43bf-4c42-b2f5-759928b1f89d",
+          ""
+        ],
+        [
+          "silk_over_copper|161077250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|ae07fe5a-9f30-43c1-8744-401867338e5e",
+          ""
+        ],
+        [
+          "silk_over_copper|161077250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|af0b363a-2350-42e9-9b2d-e0a4eab0a27d",
+          ""
+        ],
+        [
+          "silk_over_copper|163617250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|130c659f-b0fe-4cf5-af90-99c96e2a30c2",
+          ""
+        ],
+        [
+          "silk_over_copper|163617250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|b7f2a0ee-312c-4ef7-867d-3ca2eb7e34a2",
+          ""
+        ],
+        [
+          "silk_over_copper|166157250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|29b32a75-26e9-41a7-b883-4c9bd03755ba",
+          ""
+        ],
+        [
+          "silk_over_copper|166157250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|19f55f1c-14b8-4af1-961a-56a7a98e17b3",
+          ""
+        ],
+        [
+          "silk_over_copper|168697250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|a7c7ba0a-2481-4619-a2ee-75ffade1b1fa",
+          ""
+        ],
+        [
+          "silk_over_copper|168697250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|11c34552-8ccd-4784-9c70-d1e21c85a8f8",
+          ""
+        ],
+        [
+          "silk_over_copper|171237250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|4078ca48-db28-4550-9315-f1e0a6102d7f",
+          ""
+        ],
+        [
+          "silk_over_copper|171237250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|035de528-10b3-4c6b-961e-fbfbaf7eccb7",
+          ""
+        ],
+        [
+          "silk_over_copper|173777250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|61c8a29a-75af-4f1c-9461-68a9062dac45",
+          ""
+        ],
+        [
+          "silk_over_copper|173777250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|e83e81f6-25d4-4491-801e-374bcab742a6",
+          ""
+        ],
+        [
+          "silk_over_copper|175289250|63400000|6f0ded8a-860c-4fdc-8936-46c331a06de6|e83e81f6-25d4-4491-801e-374bcab742a6",
+          ""
+        ],
+        [
+          "silk_over_copper|175293250|45620000|bd299237-1dc1-47bf-aea7-295af78e8318|61c8a29a-75af-4f1c-9461-68a9062dac45",
+          ""
+        ],
+        [
+          "silk_overlap|126357250|39885000|69f780f8-29f8-4293-9dcd-98d789710c45|8013d5f1-b3fa-4921-ae71-e3ec6beac58c",
+          ""
+        ],
+        [
+          "silk_overlap|126357250|41355000|1c962b10-5956-40ef-ae85-3798df7ba76d|8013d5f1-b3fa-4921-ae71-e3ec6beac58c",
+          ""
+        ],
+        [
+          "silk_overlap|126502069|40810476|8013d5f1-b3fa-4921-ae71-e3ec6beac58c|eb2c8cd3-45e2-4d52-80bf-73f491404ee6",
+          ""
+        ],
+        [
+          "text_height|162050000|39230000|ad1d2036-4dfc-48af-a6a5-515cef847ba7|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_height|164590000|39230000|f81cc4dc-ff38-45d6-b5f7-069fa1c5d347|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_height|167150000|39190000|ea0f9ff4-96d5-4441-bd05-1c1f6efe36e1|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_height|169690000|39190000|6d076719-74c7-4fa5-93a5-1f99d0d48db5|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_height|172210000|39200000|7e8c04f7-7b79-4b85-ad3c-812918c8a4fe|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_height|174750000|39200000|c6acdd1d-d41d-4d72-9df7-a76351c21ab5|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_height|177493250|52932000|3e8e77de-db77-4796-a47c-c0d9a09c02ac|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -140,23 +259,23 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_clearance": 0.15,
+        "min_connection": 0.15,
+        "min_copper_edge_clearance": 0.25,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.18,
+        "min_hole_to_hole": 0.1,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
-        "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
+        "min_resolved_spokes": 1,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1.0,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.15,
+        "min_via_diameter": 0.3,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -206,7 +325,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +354,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -519,6 +645,32 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "diff_pair_gap": 0.15,
+        "diff_pair_width": 0.2774,
+        "name": "90R_Diff",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "PWR3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6
+      },
+      {
+        "name": "PWR5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -526,7 +678,40 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "90R_Diff",
+        "pattern": "USB_D-"
+      },
+      {
+        "netclass": "90R_Diff",
+        "pattern": "USB_D+"
+      },
+      {
+        "netclass": "90R_Diff",
+        "pattern": "USB_D(+|-)"
+      },
+      {
+        "netclass": "PWR3V3",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "PWR5",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "PWR5",
+        "pattern": "VIN-USB"
+      },
+      {
+        "netclass": "PWR5",
+        "pattern": "VIN-EXT"
+      },
+      {
+        "netclass": "PWR5",
+        "pattern": "ESP32_VDD"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -675,7 +860,7 @@
         "uuid": "c47e8655-d2b7-4232-b3b2-0253a92e72fc"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-14,#PWR16,#PWR20-56,#PWR62,#SYM1-2,C1-26,D1-4,H1-4,IC1,J1-13,LED4-5,R1-28,SW1-2,TP1-3,TP9-10,U1-9,Y1-4",
+    "used_designators": "#FLG1-3,#PWR1-14,#PWR16,#PWR20-56,#PWR62,#SYM1-2,C1-26,D1-4,H1-6,IC1,J1-13,LED4-5,R1-28,SW1-2,SYM1-2,TP1-3,TP9-10,U1-9,Y1-4",
     "variants": []
   },
   "sheets": [

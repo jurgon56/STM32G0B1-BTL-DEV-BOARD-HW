@@ -2727,6 +2727,158 @@
 		(color 0 0 0 0)
 		(uuid "fab7f7af-2457-48f4-98c6-d7ccdbbad0dd")
 	)
+	(no_connect
+		(at 118.11 133.35)
+		(uuid "08fb33ac-d353-4641-ab7c-9310c8a87138")
+	)
+	(no_connect
+		(at 118.11 125.73)
+		(uuid "0e7ffb71-d65e-4b1d-8e88-f35d0cbf78f6")
+	)
+	(no_connect
+		(at 118.11 105.41)
+		(uuid "15b6a693-be99-46ca-a6d5-d70c68cf4f7d")
+	)
+	(no_connect
+		(at 118.11 120.65)
+		(uuid "17d98db6-1a4e-4dea-87c3-555e5bda18f8")
+	)
+	(no_connect
+		(at 173.99 123.19)
+		(uuid "29d0e17d-28e9-484c-9ccf-beafbe4d1d99")
+	)
+	(no_connect
+		(at 173.99 100.33)
+		(uuid "3ae15f1b-f63a-4ed9-b42c-2015e65d6b74")
+	)
+	(no_connect
+		(at 118.11 107.95)
+		(uuid "3ddd01c7-f507-49d2-8522-939dec6bb5cd")
+	)
+	(no_connect
+		(at 173.99 120.65)
+		(uuid "3e338aca-5883-4e89-92f1-6d4bcaa40769")
+	)
+	(no_connect
+		(at 173.99 153.67)
+		(uuid "3e8d9c8f-91d6-4b1d-b28a-0f2c12cb4e7b")
+	)
+	(no_connect
+		(at 118.11 130.81)
+		(uuid "42557784-f41f-4d5b-861b-37eb06400b0c")
+	)
+	(no_connect
+		(at 173.99 151.13)
+		(uuid "447dfba7-f7de-48f9-8714-fee0a748547f")
+	)
+	(no_connect
+		(at 118.11 153.67)
+		(uuid "47663ff2-5984-4960-ae2f-4c72a23cca9b")
+	)
+	(no_connect
+		(at 173.99 140.97)
+		(uuid "49fe4da8-13ed-426b-9a79-708ca39b9040")
+	)
+	(no_connect
+		(at 173.99 128.27)
+		(uuid "54301ef0-99e7-43d4-957c-62ae3f478315")
+	)
+	(no_connect
+		(at 173.99 148.59)
+		(uuid "56612deb-b1fb-48c8-b9a7-b7cf5780d078")
+	)
+	(no_connect
+		(at 118.11 151.13)
+		(uuid "5ab0bbb9-66eb-4fde-8698-590f5e473623")
+	)
+	(no_connect
+		(at 118.11 138.43)
+		(uuid "5bbffc8b-4295-4f59-8b8b-6876d7bd699f")
+	)
+	(no_connect
+		(at 173.99 125.73)
+		(uuid "5eafcee2-99ab-401a-814c-01e4c6c25715")
+	)
+	(no_connect
+		(at 173.99 105.41)
+		(uuid "6426e046-0362-4112-8528-2e1243e262cf")
+	)
+	(no_connect
+		(at 118.11 118.11)
+		(uuid "699f4ca4-2248-4db2-bc4f-2fb17b4ba471")
+	)
+	(no_connect
+		(at 173.99 146.05)
+		(uuid "6bc3ee7a-6c87-4814-8abd-f3a8c95c2a54")
+	)
+	(no_connect
+		(at 173.99 156.21)
+		(uuid "7317f7a7-0717-49b0-870f-95a0f4129f09")
+	)
+	(no_connect
+		(at 118.11 102.87)
+		(uuid "7ae3070e-47d8-4b8a-9448-3a8abd1f5c75")
+	)
+	(no_connect
+		(at 118.11 146.05)
+		(uuid "82afb878-45ee-404b-9618-fcf9f596daf0")
+	)
+	(no_connect
+		(at 118.11 148.59)
+		(uuid "9135f0b4-ceb6-4fae-89a2-9c860262a4aa")
+	)
+	(no_connect
+		(at 173.99 138.43)
+		(uuid "9d0ab69a-98a5-4ea9-b115-306c945f56e5")
+	)
+	(no_connect
+		(at 173.99 143.51)
+		(uuid "b1cedc42-cda7-4e67-b499-5c9ec3ee80cd")
+	)
+	(no_connect
+		(at 173.99 95.25)
+		(uuid "b356a8aa-800c-4c5f-be97-c76ad6a0063e")
+	)
+	(no_connect
+		(at 118.11 135.89)
+		(uuid "c317901f-570f-4fa1-bef8-edf059d3c317")
+	)
+	(no_connect
+		(at 173.99 113.03)
+		(uuid "c3cf6b6c-1777-40af-b27a-0d7056b501e5")
+	)
+	(no_connect
+		(at 118.11 97.79)
+		(uuid "c45a8e0d-0afe-4231-9e78-b41ec942a084")
+	)
+	(no_connect
+		(at 118.11 128.27)
+		(uuid "c5f0ee0d-a953-42e0-8d1d-c8727423e488")
+	)
+	(no_connect
+		(at 118.11 143.51)
+		(uuid "cef25e4a-8ffa-411d-b0d5-501cfc6fdf21")
+	)
+	(no_connect
+		(at 118.11 110.49)
+		(uuid "d26f8176-f511-45f7-b57f-004f46b98590")
+	)
+	(no_connect
+		(at 118.11 115.57)
+		(uuid "d32fba70-404e-446e-9688-d366e726670d")
+	)
+	(no_connect
+		(at 118.11 100.33)
+		(uuid "dc980c6f-ac49-4e64-98ea-51ad4b95653e")
+	)
+	(no_connect
+		(at 173.99 130.81)
+		(uuid "eb5af701-5caa-431e-b377-de6a2d02caba")
+	)
+	(no_connect
+		(at 118.11 140.97)
+		(uuid "f9a29e44-9c60-454f-b850-ed702ed26838")
+	)
 	(wire
 		(pts
 			(xy 220.98 87.63) (xy 227.33 87.63)
@@ -2796,6 +2948,16 @@
 			(type default)
 		)
 		(uuid "0dcc7180-65ff-4d73-9e21-d2e7237c2d06")
+	)
+	(wire
+		(pts
+			(xy 105.41 123.19) (xy 118.11 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "151bc566-b884-4502-9ad9-dcf2b553016e")
 	)
 	(wire
 		(pts
@@ -3069,16 +3231,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 118.11) (xy 196.85 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d42ea35-315f-470c-ad4a-59d88b7448e9")
-	)
-	(wire
-		(pts
 			(xy 81.28 46.99) (xy 81.28 49.53)
 		)
 		(stroke
@@ -3286,6 +3438,16 @@
 			(type default)
 		)
 		(uuid "bef766e1-2edc-4579-a6f9-10f75d49e22c")
+	)
+	(wire
+		(pts
+			(xy 105.41 95.25) (xy 118.11 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4ea63fe-94db-436c-bdb3-7e615b5d191b")
 	)
 	(wire
 		(pts
@@ -3568,6 +3730,29 @@
 			)
 		)
 	)
+	(global_label "STB"
+		(shape input)
+		(at 105.41 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8bf6a40a-8233-40d6-be82-5db6c9bf21ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.9777 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MCU-UART-TX"
 		(shape input)
 		(at 227.33 74.93 0)
@@ -3798,6 +3983,29 @@
 			)
 		)
 	)
+	(global_label "GPIO-DEBUG-3"
+		(shape output)
+		(at 105.41 123.19 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f0f72ae1-6c84-491b-be20-213954d868e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.3057 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MCU-UART-RX"
 		(shape input)
 		(at 227.33 87.63 0)
@@ -3844,29 +4052,6 @@
 			)
 		)
 	)
-	(global_label "GPIO-DEBUG-3"
-		(shape output)
-		(at 196.85 118.11 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fcae5d85-0c69-4828-af67-77cea5d4eb2e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 214.9543 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Device:R")
 		(at 185.42 133.35 90)
@@ -3878,7 +4063,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0eaa0c54-1b21-40a8-b3ac-ac9b0820b34e")
-		(property "Reference" "R12"
+		(property "Reference" "R10"
 			(at 180.594 132.334 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3951,7 +4136,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "R12")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -4048,7 +4233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2246d352-7b83-4b7b-b15e-fe4903074893")
-		(property "Reference" "C19"
+		(property "Reference" "C12"
 			(at 161.29 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,7 +4308,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "C19")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -4219,7 +4404,7 @@
 		(dnp no)
 		(uuid "5a422a75-9de1-4b76-ac3e-ce4c34403531")
 		(property "Reference" "Y3"
-			(at 96.52 82.5501 90)
+			(at 95.758 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4229,8 +4414,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12Mhz 33pF"
-			(at 96.52 80.0101 90)
+		(property "Value" "CSTNE12M0GH5L000R"
+			(at 96.266 82.042 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4240,7 +4426,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Mouser_Parts:CSTNE12M0G55A000R0"
+		(property "Footprint" "gorakTechLibrary:CSTNE12M0G55A000R0"
 			(at 92.71 80.645 0)
 			(hide yes)
 			(show_name no)
@@ -4273,62 +4459,9 @@
 				)
 			)
 		)
-		(property "Part Number" " 81-CSTNE12M0GH5L000R"
+		(property "PN" " 81-CSTNE12M0GH5L000R"
 			(at 107.95 77.724 90)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Programming Manual" ""
-			(at 92.71 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference Manual" ""
-			(at 92.71 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "USB Spec" ""
-			(at 92.71 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Numbers" ""
-			(at 92.71 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 92.71 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4445,7 +4578,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f58f3b1-41ee-40b0-9073-859fb99dec55")
-		(property "Reference" "C14"
+		(property "Reference" "C10"
 			(at 120.65 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4520,7 +4653,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "C14")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4771,7 +4904,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d4cc154-68f5-4132-ab73-68c627b6785b")
-		(property "Reference" "R11"
+		(property "Reference" "R9"
 			(at 180.594 91.694 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4844,7 +4977,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "R11")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -4862,7 +4995,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99ca9002-549e-4461-8fe6-feaa45e5611f")
-		(property "Reference" "C13"
+		(property "Reference" "C9"
 			(at 102.87 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4937,7 +5070,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "C13")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -4954,7 +5087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae6909d2-bd83-4c2e-96fd-0b519306c679")
-		(property "Reference" "R22"
+		(property "Reference" "R11"
 			(at 180.594 134.874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5027,7 +5160,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "R22")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5122,8 +5255,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3215b3c-665f-4eb9-acd0-9eac2182813f")
-		(property "Reference" "R9"
-			(at 180.086 86.614 90)
+		(property "Reference" "R7"
+			(at 180.594 86.614 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5195,7 +5328,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "R9")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -5213,7 +5346,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d902d63e-44d5-40be-b04f-10d493575fa8")
-		(property "Reference" "C18"
+		(property "Reference" "C11"
 			(at 138.43 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,7 +5421,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "C18")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -5306,7 +5439,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dea13e66-9364-4f56-87b6-bc55eaed4c89")
-		(property "Reference" "C20"
+		(property "Reference" "C13"
 			(at 179.07 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5381,7 +5514,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "C20")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -5678,7 +5811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0422a68-ccd1-4157-add6-344195745d4c")
-		(property "Reference" "R10"
+		(property "Reference" "R8"
 			(at 180.594 89.154 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5751,7 +5884,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "R10")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -5769,7 +5902,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5f0e472-1482-4b0f-95cb-a0f386544a93")
-		(property "Reference" "C12"
+		(property "Reference" "C8"
 			(at 85.09 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5844,7 +5977,7 @@
 		(instances
 			(project "STM32G0B1_BTL_DEV_BOARD"
 				(path "/c47e8655-d2b7-4232-b3b2-0253a92e72fc/339cea9c-bb0a-4739-ad71-c4b009321006"
-					(reference "C12")
+					(reference "C8")
 					(unit 1)
 				)
 			)
