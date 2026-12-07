@@ -1228,7 +1228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 191.4652 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1261,7 +1261,7 @@
 				)
 			)
 		)
-		(property "PN" "CC0805KRX7R9BB104"
+		(property "PN" ""
 			(at 190.5 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1318,7 +1318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 93.98 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -1488,7 +1488,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 192.278 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -1521,62 +1521,9 @@
 				)
 			)
 		)
-		(property "Part Number" "311-5.1KARTR-ND"
+		(property "PN" ""
 			(at 190.5 67.31 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Programming Manual" ""
-			(at 190.5 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference Manual" ""
-			(at 190.5 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "USB Spec" ""
-			(at 190.5 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Numbers" ""
-			(at 190.5 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 190.5 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1711,7 +1658,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 84.328 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -1734,17 +1681,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" ""
 			(at 82.55 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1813,7 +1749,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 109.22 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -1905,7 +1841,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 84.328 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -1938,7 +1874,7 @@
 				)
 			)
 		)
-		(property "Part Number" "311-5.1KARTR-ND"
+		(property "PN" ""
 			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)

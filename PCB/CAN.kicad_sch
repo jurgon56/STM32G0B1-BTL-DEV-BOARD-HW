@@ -1162,7 +1162,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 102.5652 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1195,7 +1195,7 @@
 				)
 			)
 		)
-		(property "PN" "CC0805KRX7R9BB104"
+		(property "PN" ""
 			(at 102.108 109.728 0)
 			(hide yes)
 			(show_name no)
@@ -1254,7 +1254,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 126.6952 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -1287,7 +1287,7 @@
 				)
 			)
 		)
-		(property "PN" "GRM21BR61E106KA73L"
+		(property "PN" ""
 			(at 126.238 77.978 0)
 			(hide yes)
 			(show_name no)
@@ -1681,7 +1681,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 138.938 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -1714,7 +1714,7 @@
 				)
 			)
 		)
-		(property "Part Number" "311-5.1KARTR-ND"
+		(property "PN" ""
 			(at 137.16 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2085,7 +2085,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 139.3952 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2118,7 +2118,7 @@
 				)
 			)
 		)
-		(property "PN" "1276-1244-1-ND"
+		(property "PN" ""
 			(at 138.938 77.978 0)
 			(hide yes)
 			(show_name no)
