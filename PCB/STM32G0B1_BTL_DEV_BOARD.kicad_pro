@@ -94,11 +94,11 @@
           ""
         ],
         [
-          "silk_over_copper|161077250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|ae07fe5a-9f30-43c1-8744-401867338e5e",
+          "silk_over_copper|161077250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|af0b363a-2350-42e9-9b2d-e0a4eab0a27d",
           ""
         ],
         [
-          "silk_over_copper|161077250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|af0b363a-2350-42e9-9b2d-e0a4eab0a27d",
+          "silk_over_copper|162077250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|ae07fe5a-9f30-43c1-8744-401867338e5e",
           ""
         ],
         [
@@ -110,19 +110,19 @@
           ""
         ],
         [
-          "silk_over_copper|166157250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|29b32a75-26e9-41a7-b883-4c9bd03755ba",
-          ""
-        ],
-        [
           "silk_over_copper|166157250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|19f55f1c-14b8-4af1-961a-56a7a98e17b3",
           ""
         ],
         [
-          "silk_over_copper|168697250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|a7c7ba0a-2481-4619-a2ee-75ffade1b1fa",
+          "silk_over_copper|167157250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|29b32a75-26e9-41a7-b883-4c9bd03755ba",
           ""
         ],
         [
           "silk_over_copper|168697250|63400000|bdf7ca91-2e93-4dbb-b7c9-62209eedc522|11c34552-8ccd-4784-9c70-d1e21c85a8f8",
+          ""
+        ],
+        [
+          "silk_over_copper|169697250|45620000|3060bb82-fae1-4d8d-b5c5-29b02b013773|a7c7ba0a-2481-4619-a2ee-75ffade1b1fa",
           ""
         ],
         [
@@ -848,7 +848,7 @@
         "uuid": "c47e8655-d2b7-4232-b3b2-0253a92e72fc"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-14,#PWR16,#PWR20-56,#PWR62,#SYM1-2,C1-26,D1-4,H1-6,IC1,J1-13,LED4-5,R1-28,SW1-2,SYM1-2,TP1-3,TP9-10,U1-9,Y1-4",
+    "used_designators": "#FLG1-3,#PWR1-14,#PWR16,#PWR20-56,#PWR62,#SYM1-2,C1-26,D1-4,FID1-4,H1-6,IC1,J1-13,LED4-5,R1-28,SW1-2,SYM1-2,TP1-3,TP9-10,U1-9,Y1-4",
     "variants": []
   },
   "sheets": [
