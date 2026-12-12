@@ -1991,7 +1991,7 @@
 		(dnp no)
 		(uuid "c80f3f45-a757-434c-9f6c-d3fda7e54115")
 		(property "Reference" "SW2"
-			(at 203.2 85.0899 90)
+			(at 210.566 84.328 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2002,7 +2002,7 @@
 			)
 		)
 		(property "Value" "SW_Reset"
-			(at 203.2 87.6299 90)
+			(at 213.868 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

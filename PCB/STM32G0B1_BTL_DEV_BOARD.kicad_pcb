@@ -2108,7 +2108,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "be070c61-9cb7-4b39-9967-e3f9a43e4c92")
@@ -8113,7 +8113,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "ef1fbf83-e73a-442a-877a-54cf267ee171")
